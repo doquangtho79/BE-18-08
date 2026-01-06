@@ -1,0 +1,67 @@
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\EmployeeManagement.GeneratedMSBuildEditorConfig.editorconfig
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\EmployeeManagement.AssemblyInfoInputs.cache
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\EmployeeManagement.AssemblyInfo.cs
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\EmployeeManagement.csproj.CoreCompileInputs.cache
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\EmployeeManagement.MvcApplicationPartsAssemblyInfo.cache
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\EmployeeManagement.RazorAssemblyInfo.cache
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\EmployeeManagement.RazorAssemblyInfo.cs
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\bin\Debug\net8.0\appsettings.Development.json
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\bin\Debug\net8.0\appsettings.json
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\bin\Debug\net8.0\EmployeeManagement.staticwebassets.runtime.json
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\bin\Debug\net8.0\EmployeeManagement.staticwebassets.endpoints.json
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\bin\Debug\net8.0\EmployeeManagement.exe
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\bin\Debug\net8.0\EmployeeManagement.deps.json
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\bin\Debug\net8.0\EmployeeManagement.runtimeconfig.json
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\bin\Debug\net8.0\EmployeeManagement.dll
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\bin\Debug\net8.0\EmployeeManagement.pdb
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\scopedcss\bundle\EmployeeManagement.styles.css
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\scopedcss\projectbundle\EmployeeManagement.bundle.scp.css
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\staticwebassets.build.json
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\staticwebassets.development.json
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\EmployeeManagement.dll
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\refint\EmployeeManagement.dll
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\EmployeeManagement.pdb
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\EmployeeManagement.genruntimeconfig.cache
+D:\Back-end Code\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\ref\EmployeeManagement.dll
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\bin\Debug\net8.0\appsettings.json
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\bin\Debug\net8.0\EmployeeManagement.staticwebassets.runtime.json
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\bin\Debug\net8.0\EmployeeManagement.staticwebassets.endpoints.json
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\bin\Debug\net8.0\EmployeeManagement.exe
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\bin\Debug\net8.0\EmployeeManagement.deps.json
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\bin\Debug\net8.0\EmployeeManagement.runtimeconfig.json
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\bin\Debug\net8.0\EmployeeManagement.dll
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\bin\Debug\net8.0\EmployeeManagement.pdb
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\EmployeeManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\EmployeeManagement.AssemblyInfoInputs.cache
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\EmployeeManagement.AssemblyInfo.cs
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\EmployeeManagement.csproj.CoreCompileInputs.cache
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\EmployeeManagement.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\EmployeeManagement.RazorAssemblyInfo.cache
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\EmployeeManagement.RazorAssemblyInfo.cs
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\EmployeeManagement.sourcelink.json
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\scopedcss\bundle\EmployeeManagement.styles.css
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\scopedcss\projectbundle\EmployeeManagement.bundle.scp.css
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\EmployeeManagement.dll
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\refint\EmployeeManagement.dll
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\EmployeeManagement.pdb
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\EmployeeManagement.genruntimeconfig.cache
+C:\Users\MINHTAN\OneDrive\Desktop\thodq\Back-End-Design-and-Programming\ThoDQ\Lab2\EmployeeManagement\EmployeeManagement\obj\Debug\net8.0\ref\EmployeeManagement.dll
